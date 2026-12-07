@@ -216,7 +216,7 @@ The Swift sample was not compiled for this repository, because building for iOS 
 
 1. Create a session from your server for a test user ID and open it in a debug build on an iPhone or in the Simulator.
 2. Check that the offerwall opens, that an offer opens in the App Store or Safari, and that the close button works.
-3. In the dashboard, open Offerwalls, your offerwall, Integration, and click **Send a test postback**. You can also send one from the Postback page. Send status 1, then status 2 for the same user, and check that the balance goes up and back down.
+3. In the dashboard, open Offerwalls, your offerwall, Integration, and click **Send a test postback**. You can also send one from the Postback section. Send status 1, then status 2 for the same user, and check that the balance goes up and back down.
 4. Test on a normal home or mobile connection. On a VPN or a cloud test device the offerwall shows a block page such as VPN detected instead of offers.
 
 ### Troubleshooting
